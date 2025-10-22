@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="navbar">
+  <ul>
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+  </nav>
+  
+  <main>
+     <article data-testid="test-profile-card">
+     <div class="circle">
+      <img 
+        class="avatar"
+        src="IMG-20250327-WA0024.jpg"
+        alt="Profile photo of Oluwadamisi Gift"
+        data-testid="test-user-avatar"
+      />
+      </div>
+
+      <div class="content">
+    <header class="card-header">
+      <h1 data-testid="test-user-name">Oluwadamisi Gift</h1>
+       <p data-testid="test-user-bio">Frontend developer; Enthusiastic learner with a love for technology, problem-solving, and creating digital solutions that make life easier.</p>
+    </header>
+       
+    <p class="time">
+       Current time (ms): 
+       <span data-testid="test-user-time" id="user-time"></span>
+    </p>
+
+    <nav class="social" aria-label="Social links">
+      <ul data-testid="test-user-social-links">
+        <li>
+         <a href="https://twitter.com/Oluwadamie2" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-twitter" aria-label="social links">Twitter</a>
+         </li>
+         <li>
+         <a href="https://github.com/Oluwadamie591" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-github"  aria-label="social links">GitHub</a>
+        </li>
+        <li>
+         <a href="https://www.linkedin.com/in/oluwadamisi-ayodele-017bb8336" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-linkedin" aria-label="social links">LinkedIn</a>
+         </li>
+      </ul>
+    </nav>
+
+  <section class="lists" aria-label="Hobbies and dislikes">
+    <div class="col">
+  <h3 id="hobbies-heading">Hobbies</h3>
+    <ul data-testid="test-user-hobbies">
+        <li>Reading</li>
+        <li>Coding challenges</li>
+        <li>Watching dance videos</li>
+        <li>Cooking</li>
+      </ul>
+      </div>
+
+      <div class="col">
+      <h3 id="dislikes-heading">Dislikes</h3>
+        <ul data-testid="test-user-dislikes">
+          <li>A lagging system</li>
+          <li>Procrastination</li>
+          <li>Rudeness</li>
+          <li>Dishonesty</li>
+        </ul>
+        </div>
+  </section>
+  </div>
+</article>
+</main>
+<script>
+  const userTimeElement = document.getElementById('user-time');
+  function updateTime() {
+    userTimeElement.textContent = Date.now();
+  }
+  updateTime();
+  setInterval(updateTime, 1000);
+</script>
+</body>
+</html>
